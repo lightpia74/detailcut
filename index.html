@@ -11,13 +11,14 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",Roboto,Arial,sans-serif;color:#181b31;background:#f6f5ff;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",Roboto,Arial,sans-serif;color:#181b31;background:#f6f5ff;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;word-break:keep-all;overflow-wrap:anywhere}
 button,input,select{font:inherit;color:inherit}
 .wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 18px}
 @media(max-width:560px){.wrap{padding:0 12px}}
 
 /* header */
 .topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(226,228,244,.9)}
+.hero p, .feature p, .step-card p, .faq details p, .faq summary{word-break:keep-all}
 .topbar-in{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-weight:800;font-size:18px;letter-spacing:-.02em}
 .brand-logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#5b52f0,#8b5cf6);display:grid;place-items:center;color:#fff;box-shadow:0 4px 12px rgba(79,70,229,.35);flex:none}
@@ -186,8 +187,8 @@ button,input,select{font:inherit;color:inherit}
 
 /* marketing sections */
 .section{padding:36px 0 0}
-.section-title{font-size:21px;font-weight:800;letter-spacing:-.02em;text-align:center;margin:0 0 6px}
-.section-lead{text-align:center;color:#6b7290;font-size:13.5px;margin:0 0 18px}
+.section-title{font-size:clamp(17px,4.4vw,21px);font-weight:800;letter-spacing:-.02em;text-align:center;margin:0 0 6px;padding:0 4px;line-height:1.35}
+.section-lead{text-align:center;color:#6b7290;font-size:clamp(12.5px,3.4vw,13.5px);margin:0 0 18px;padding:0 4px}
 .feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media(max-width:900px){.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.feature-grid{grid-template-columns:1fr}}
